@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env*
+.idea/
+.vscode/
+data/raw/*
+data/processed/*
+data/features/*
+!data/*/.gitkeep
+models/*
+!models/.gitkeep
+*.pkl
+*.pt
+*.pth
+*.npz
+*.log
+results/*.csv
+.DS_Store
+Thumbs.db
+
+# Local reproductions and archives
+/runs/
+*.zip
+*.bundle

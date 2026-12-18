@@ -1,0 +1,9 @@
+﻿split,field,count,min,mean,median,p90,p95,max
+train,input_length,40000,4,17.412,14.0,29.0,38.0,314
+train,output_length,40000,1,55.176,40.0,120.0,150.0,964
+val,input_length,5000,4,17.751,14.0,30.0,38.0,518
+val,output_length,5000,1,57.224,43.0,122.0,154.05,740
+test,input_length,5000,4,17.41,14.0,29.0,38.0,309
+test,output_length,5000,1,55.581,42.0,120.0,145.05,628
+all,input_length,50000,4,17.446,14.0,29.0,38.0,518
+all,output_length,50000,1,55.421,41.0,120.0,150.0,964

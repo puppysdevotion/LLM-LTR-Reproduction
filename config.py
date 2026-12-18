@@ -1,0 +1,21 @@
+from pathlib import Path
+
+ROOT_DIR = Path(__file__).resolve().parent
+DATA_DIR = ROOT_DIR / 'data' / 'processed'
+FEATURE_DIR = ROOT_DIR / 'data' / 'features'
+MODEL_DIR = ROOT_DIR / 'models'
+RESULT_DIR = ROOT_DIR / 'results'
+RAW_DIR = ROOT_DIR / 'data' / 'raw'
+RANDOM_SEED = 42
+SAMPLE_SIZE = 50000
+TRAIN_RATIO, VAL_RATIO, TEST_RATIO = .8, .1, .1
+BUCKET_SIZE = 10
+MAX_FEATURES = 2000
+HIDDEN_DIMS = [128, 64]
+TRAIN_BATCH_SIZE = 32
+EPOCHS = 15
+LEARNING_RATE = .001
+DEVICE = 'cpu'
+REQUEST_COUNTS = [100, 200, 300, 500]
+CONCURRENCY_LIST = [4, 8, 16, 32]
+ALGORITHMS = ['FCFS', 'ORACLE_SJF', 'LTR', 'LTR_FAIR']

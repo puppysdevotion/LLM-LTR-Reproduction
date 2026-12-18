@@ -1,0 +1,43 @@
+{
+  "source": "alpaca_data.json",
+  "source_sha256": "2eddafc6b977608d778aaab8dfc7e50e547b3af9826dfb9e909d9fc362e4a419",
+  "seed": 42,
+  "tokenizer": "cl100k_base / encode_ordinary",
+  "bucket_size": 10,
+  "counts": {
+    "read": 52002,
+    "eligible": 51974,
+    "invalid": 28
+  },
+  "samples": 50000,
+  "splits": {
+    "train": 40000,
+    "val": 5000,
+    "test": 5000
+  },
+  "dimensions": 2000,
+  "input_output_tau_b": -0.1677579636798664,
+  "python": "3.12.16",
+  "versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "ijson": "3.6.0",
+    "tiktoken": "0.14.0",
+    "matplotlib": "3.10.8",
+    "joblib": "1.5.3"
+  },
+  "sha256": {
+    "data/processed/test.csv": "7f58991acbf192c3797e1788d6452168a97125a5684a2efb871a1e2313ad9a97",
+    "data/processed/train.csv": "33dcbedc2fe150cab2d4784c8b886e366149818711adceeb4c5848f14cb81277",
+    "data/processed/val.csv": "c88781cbc88f5a1671fb340fab8aef8a5313b67be43e1eb25ac927ec21f976c9",
+    "data/features/X_train.npz": "9953afdc468f24383c0cf720e5166d4c000bed06bf3cb811fe3c614670e87ccf",
+    "data/features/X_val.npz": "bf3afe7434afc262873430adcbf7d6d31ec5be2be37b1776a556708a08f9aecc",
+    "data/features/vectorizer.pkl": "c21ecee14dceead38685fc14c177dad2ce7a6bb24c81a917adcb02eac53e8af1",
+    "data/features/X_test.npz": "f69d26beddb8beffa808d8c68edfa400342c2d4a3e73c7989232fdadb65e44c6",
+    "results/tables/length_stats.csv": "d07ac688ad5defc38308f47a74a0b4dbf1c8990e6f4e87e060ef35abfdd28080",
+    "results/figures/output_length_distribution.png": "98834eb8517c86737b8dab8ebf107f60a5c3c1ae048776a3f24be624fb441f5d",
+    "results/figures/input_length_distribution.png": "e69d123618738b5c97cf8956cf741c0069071b41898aa4d21938a1f7ed23b133",
+    "results/figures/length_correlation.png": "843b6a837efb5e57e1ef3e5e92e31c7c2137228c74f308198ecc1092317ef21d"
+  }
+}
