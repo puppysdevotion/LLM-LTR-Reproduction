@@ -97,7 +97,6 @@ def check_chapters(tables,main,b5,sweep,scores,rl,chapter5,chapter6):
         x=pick(at(main),kind,"LTR")
         y=pick(at(main),kind,"LTR_FAIR")
         a=pick(at(main),kind,"FCFS")
-        o=pick(at(main),kind,"ORACLE_SJF")
         before=pick(at(b5),kind,"LTR_B5")
         times=at(main).query("scenario==@kind").pivot(index=["run_id","request_id"],columns="algorithm",values="latency")
         faster,equal,slower=direction(times.LTR-times.FCFS)
@@ -107,7 +106,7 @@ def check_chapters(tables,main,b5,sweep,scores,rl,chapter5,chapter6):
         for desc,shown,val,p in [
                 ("相对 FCFS 降幅",["84.71","81.88"],-change(metric(a,M),metric(x,M)),2),
                 ("相对 FCFS 每 token P90 降幅",["92.49","84.41"],-change(metric(a,"latency_per_token_p90"),metric(x,"latency_per_token_p90")),2),
-                ("相对真实长度差距",["25.60","94.80"],change(metric(o,M),metric(x,M)),2),
+                ("短请求平均总延迟降幅",["95.32","90.13"],-change(size(a,"1–10").latency.mean(),size(x,"1–10").latency.mean()),2),
                 ("提权 W P90 降幅",["55.38","13.81"],-change(metric(x,W),metric(y,W)),2),
                 ("提权 D 增幅",["35.19","9.40"],change(x.latency.mean(),y.latency.mean()),2),
                 ("提权 d 变化率",["48.84","-3.96"],change(metric(x,M),metric(y,M)),2),
@@ -131,10 +130,10 @@ def check_chapters(tables,main,b5,sweep,scores,rl,chapter5,chapter6):
                 check("图 6-3",code+" D","-3.30" if keep else "64.72",d.delay.sum()/900)
                 check("图 6-3",code+" d","-1.198" if keep else "0.601",(d.delay/d.output_length).sum()/900,3)
     ab=tables["ablation_runs"]
-    fair=ab.query("contrast=='starvation_prevention'")
-    for kind,expected in zip(LOADS,[12,4]):
-        check("论文对照",kind+" 开销超过 30%",expected,(fair[fair.scenario==kind][M+"_change_pct"]>30).sum(),0)
-    check("论文对照","最大等待间隔均值方向",[72,24,0],direction(fair.max_waiting_time_mean_delta),None)
+    pooled=tables["ablation"].query("contrast=='reinforce'")
+    for kind,expected in zip(LOADS,[[8,8,0],[16,0,0]]):
+        changes=pooled[pooled.scenario==kind][M+"_delta"]
+        check("微调",kind+" 分配置方向",expected,direction(changes),None)
     check("微调","逐批方向",[55,24,17],direction(ab[ab.contrast=="reinforce"][M+"_delta"]),None)
     check("微调","合并方向",[24,8,0],direction(tables["ablation"].query("contrast=='reinforce'")[M+"_delta"]),None)
     for i,(model,number,score) in enumerate([("B5","0.6111","4.962267"),("B6","0.6123","4.788108")]):
@@ -147,4 +146,11 @@ def check_chapters(tables,main,b5,sweep,scores,rl,chapter5,chapter6):
     for row,expected in zip(focus.itertuples(),[("9.0414","8.2835","-8.38"),("8.0385","7.9892","-0.61")],strict=True):
         for key,val,n in zip(["b5_mean","b6_mean","change_pct"],expected,[4,4,2]):
             check("敏感性",row.sample+" "+key,val,getattr(row,key),n)
+    # 用逐请求时刻独立核对个案对全体净降幅的贡献。
+    def cases(df,alg):
+        x=pick(at(df,4),"poisson",alg)
+        return x.set_index(["run_id","request_id"]).latency_per_token
+    saving=cases(b5,"LTR_B5")-cases(main,"LTR")
+    portion=saving.xs(43547,level="request_id").sum()/saving.sum()
+    check("敏感性","43547 对净降幅的贡献（%）","93.50",100*portion,2)
     return pd.DataFrame(rows,columns=["section","item","reported","recalculated","status"])
