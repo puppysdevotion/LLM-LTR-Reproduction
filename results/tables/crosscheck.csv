@@ -1,0 +1,173 @@
+﻿section,item,reported,recalculated,status
+表 5-2,泊松 FCFS latency_mean,163.69,163.69,一致
+表 5-2,泊松 FCFS latency_per_token_mean,10.34,10.34,一致
+表 5-2,泊松 FCFS latency_per_token_p90,21.69,21.69,一致
+表 5-2,泊松 FCFS max_waiting_time_mean,110.94,110.94,一致
+表 5-2,泊松 FCFS max_waiting_time_p90,282.00,282.00,一致
+表 5-2,泊松 ORACLE_SJF latency_mean,96.60,96.60,一致
+表 5-2,泊松 ORACLE_SJF latency_per_token_mean,1.26,1.26,一致
+表 5-2,泊松 ORACLE_SJF latency_per_token_p90,1.33,1.33,一致
+表 5-2,泊松 ORACLE_SJF max_waiting_time_mean,32.99,32.99,一致
+表 5-2,泊松 ORACLE_SJF max_waiting_time_p90,21.00,21.00,一致
+表 5-2,泊松 LTR latency_mean,111.98,111.98,一致
+表 5-2,泊松 LTR latency_per_token_mean,1.58,1.58,一致
+表 5-2,泊松 LTR latency_per_token_p90,1.63,1.63,一致
+表 5-2,泊松 LTR max_waiting_time_mean,47.92,47.92,一致
+表 5-2,泊松 LTR max_waiting_time_p90,38.10,38.10,一致
+表 5-2,泊松 LTR_FAIR latency_mean,151.38,151.38,一致
+表 5-2,泊松 LTR_FAIR latency_per_token_mean,2.35,2.35,一致
+表 5-2,泊松 LTR_FAIR latency_per_token_p90,5.15,5.15,一致
+表 5-2,泊松 LTR_FAIR max_waiting_time_mean,9.68,9.68,一致
+表 5-2,泊松 LTR_FAIR max_waiting_time_p90,17.00,17.00,一致
+表 5-2,突发 FCFS latency_mean,"1,020.86",1020.86,一致
+表 5-2,突发 FCFS latency_per_token_mean,83.14,83.14,一致
+表 5-2,突发 FCFS latency_per_token_p90,165.27,165.27,一致
+表 5-2,突发 FCFS max_waiting_time_mean,968.11,968.11,一致
+表 5-2,突发 FCFS max_waiting_time_p90,"1,752.10",1752.10,一致
+表 5-2,突发 ORACLE_SJF latency_mean,545.24,545.24,一致
+表 5-2,突发 ORACLE_SJF latency_per_token_mean,7.73,7.73,一致
+表 5-2,突发 ORACLE_SJF latency_per_token_p90,12.06,12.06,一致
+表 5-2,突发 ORACLE_SJF max_waiting_time_mean,492.49,492.49,一致
+表 5-2,突发 ORACLE_SJF max_waiting_time_p90,"1,360.50",1360.50,一致
+表 5-2,突发 LTR latency_mean,653.31,653.31,一致
+表 5-2,突发 LTR latency_per_token_mean,15.06,15.06,一致
+表 5-2,突发 LTR latency_per_token_p90,25.77,25.77,一致
+表 5-2,突发 LTR max_waiting_time_mean,600.56,600.56,一致
+表 5-2,突发 LTR max_waiting_time_p90,"1,522.40",1522.40,一致
+表 5-2,突发 LTR_FAIR latency_mean,714.73,714.73,一致
+表 5-2,突发 LTR_FAIR latency_per_token_mean,14.47,14.47,一致
+表 5-2,突发 LTR_FAIR latency_per_token_p90,23.78,23.78,一致
+表 5-2,突发 LTR_FAIR max_waiting_time_mean,473.94,473.94,一致
+表 5-2,突发 LTR_FAIR max_waiting_time_p90,"1,312.20",1312.20,一致
+表 5-3,4 下降,12,12,一致
+表 5-3,4 持平,0,0,一致
+表 5-3,4 上升,0,0,一致
+表 5-3,8 下降,8,8,一致
+表 5-3,8 持平,0,0,一致
+表 5-3,8 上升,4,4,一致
+表 5-3,16 下降,0,0,一致
+表 5-3,16 持平,12,12,一致
+表 5-3,16 上升,0,0,一致
+表 5-3,32 下降,0,0,一致
+表 5-3,32 持平,12,12,一致
+表 5-3,32 上升,0,0,一致
+表 5-3,合计 下降,20,20,一致
+表 5-3,合计 持平,24,24,一致
+表 5-3,合计 上升,4,4,一致
+表 6-1,poisson 每 token 延迟均值,29 / 19 / 0,29 / 19 / 0,一致
+表 6-1,burst 每 token 延迟均值,48 / 0 / 0,48 / 0 / 0,一致
+表 6-1,poisson 每 token 延迟 P90,24 / 24 / 0,24 / 24 / 0,一致
+表 6-1,burst 每 token 延迟 P90,48 / 0 / 0,48 / 0 / 0,一致
+表 6-1,poisson 总延迟均值,28 / 20 / 0,28 / 20 / 0,一致
+表 6-1,burst 总延迟均值,48 / 0 / 0,48 / 0 / 0,一致
+表 6-1,poisson 总延迟 P90,9 / 23 / 16,9 / 23 / 16,一致
+表 6-1,burst 总延迟 P90,45 / 0 / 3,45 / 0 / 3,一致
+表 6-2,泊松 1–10 FCFS,122.46,122.46,一致
+表 6-2,泊松 1–10 LTR,5.73,5.73,一致
+表 6-2,泊松 1–10 LTR_FAIR,10.35,10.35,一致
+表 6-2,泊松 11–119 FCFS,159.52,159.52,一致
+表 6-2,泊松 11–119 LTR,94.12,94.12,一致
+表 6-2,泊松 11–119 LTR_FAIR,140.36,140.36,一致
+表 6-2,泊松 ≥120 FCFS,274.11,274.11,一致
+表 6-2,泊松 ≥120 LTR,446.54,446.54,一致
+表 6-2,泊松 ≥120 LTR_FAIR,506.19,506.19,一致
+表 6-2,突发 1–10 FCFS,964.14,964.14,一致
+表 6-2,突发 1–10 LTR,95.17,95.17,一致
+表 6-2,突发 1–10 LTR_FAIR,78.37,78.37,一致
+表 6-2,突发 11–119 FCFS,"1,021.52",1021.52,一致
+表 6-2,突发 11–119 LTR,710.53,710.53,一致
+表 6-2,突发 11–119 LTR_FAIR,767.61,767.61,一致
+表 6-2,突发 ≥120 FCFS,"1,127.79",1127.79,一致
+表 6-2,突发 ≥120 LTR,"1,348.50",1348.50,一致
+表 6-2,突发 ≥120 LTR_FAIR,"1,594.26",1594.26,一致
+表 6-3,poisson H8 Q4 latency_mean,143.41,143.41,一致
+表 6-3,poisson H8 Q4 latency_per_token_mean,2.48,2.48,一致
+表 6-3,poisson H8 Q4 max_waiting_time_p90,11.00,11.00,一致
+表 6-3,burst H8 Q4 latency_mean,684.51,684.51,一致
+表 6-3,burst H8 Q4 latency_per_token_mean,14.54,14.54,一致
+表 6-3,burst H8 Q4 max_waiting_time_p90,"1,411.00",1411.00,一致
+表 6-3,poisson H16 Q4 latency_mean,151.38,151.38,一致
+表 6-3,poisson H16 Q4 latency_per_token_mean,2.35,2.35,一致
+表 6-3,poisson H16 Q4 max_waiting_time_p90,17.00,17.00,一致
+表 6-3,burst H16 Q4 latency_mean,714.73,714.73,一致
+表 6-3,burst H16 Q4 latency_per_token_mean,14.47,14.47,一致
+表 6-3,burst H16 Q4 max_waiting_time_p90,"1,312.20",1312.20,一致
+表 6-3,poisson H32 Q4 latency_mean,137.81,137.81,一致
+表 6-3,poisson H32 Q4 latency_per_token_mean,1.88,1.88,一致
+表 6-3,poisson H32 Q4 max_waiting_time_p90,33.00,33.00,一致
+表 6-3,burst H32 Q4 latency_mean,773.69,773.69,一致
+表 6-3,burst H32 Q4 latency_per_token_mean,15.06,15.06,一致
+表 6-3,burst H32 Q4 max_waiting_time_p90,"1,084.60",1084.60,一致
+表 6-3,poisson H16 Q2 latency_mean,138.54,138.54,一致
+表 6-3,poisson H16 Q2 latency_per_token_mean,1.90,1.90,一致
+表 6-3,poisson H16 Q2 max_waiting_time_p90,17.00,17.00,一致
+表 6-3,burst H16 Q2 latency_mean,774.25,774.25,一致
+表 6-3,burst H16 Q2 latency_per_token_mean,14.93,14.93,一致
+表 6-3,burst H16 Q2 max_waiting_time_p90,"1,082.20",1082.20,一致
+表 6-3,poisson H16 Q8 latency_mean,144.99,144.99,一致
+表 6-3,poisson H16 Q8 latency_per_token_mean,2.70,2.70,一致
+表 6-3,poisson H16 Q8 max_waiting_time_p90,20.00,20.00,一致
+表 6-3,burst H16 Q8 latency_mean,684.41,684.41,一致
+表 6-3,burst H16 Q8 latency_per_token_mean,14.58,14.58,一致
+表 6-3,burst H16 Q8 max_waiting_time_p90,"1,429.20",1429.20,一致
+规模,主记录,105600,105600,一致
+规模,批次,96,96,一致
+规模,编号,1345,1345,一致
+规模,代表配置编号,849,849,一致
+规模,B5,26400,26400,一致
+规模,参数对照含默认,9000,9000,一致
+图 6-2,超过容量步数 B8,18096,18096,一致
+图 6-2,超过容量步数 B16,95,95,一致
+图 6-2,超过容量步数 B32,0,0,一致
+图 6-2,峰值 B32,17,17,一致
+表 6-1,泊松 B4 总延迟 P90 上升,12,12,一致
+逐请求,poisson 提前,675,675,一致
+逐请求,poisson 持平,138,138,一致
+逐请求,poisson 推迟,87,87,一致
+代表配置,poisson 相对 FCFS 降幅,84.71,84.71,一致
+代表配置,poisson 相对 FCFS 每 token P90 降幅,92.49,92.49,一致
+代表配置,poisson 相对真实长度差距,25.60,25.60,一致
+代表配置,poisson 提权 W P90 降幅,55.38,55.38,一致
+代表配置,poisson 提权 D 增幅,35.19,35.19,一致
+代表配置,poisson 提权 d 变化率,48.84,48.84,一致
+代表配置,poisson B5,1.5982,1.5982,一致
+代表配置,poisson B6,1.5803,1.5803,一致
+代表配置,poisson 微调降幅,1.12,1.12,一致
+长请求,LTR TTFT,174.58,174.58,一致
+长请求,LTR W,844.90,844.90,一致
+长请求,LTR_FAIR TTFT,15.16,15.16,一致
+长请求,LTR_FAIR W,26.40,26.40,一致
+式 6-1,中等长度占比,72.7,72.7,一致
+逐请求,burst 提前,610,610,一致
+逐请求,burst 持平,2,2,一致
+逐请求,burst 推迟,288,288,一致
+代表配置,burst 相对 FCFS 降幅,81.88,81.88,一致
+代表配置,burst 相对 FCFS 每 token P90 降幅,84.41,84.41,一致
+代表配置,burst 相对真实长度差距,94.80,94.80,一致
+代表配置,burst 提权 W P90 降幅,13.81,13.81,一致
+代表配置,burst 提权 D 增幅,9.40,9.40,一致
+代表配置,burst 提权 d 变化率,-3.96,-3.96,一致
+代表配置,burst B5,15.3324,15.3324,一致
+代表配置,burst B6,15.0623,15.0623,一致
+代表配置,burst 微调降幅,1.76,1.76,一致
+式 6-1,突发平均总延迟增量,61.42,61.42,一致
+图 6-3,短 D,-3.30,-3.30,一致
+图 6-3,短 d,-1.198,-1.198,一致
+图 6-3,中长 D,64.72,64.72,一致
+图 6-3,中长 d,0.601,0.601,一致
+论文对照,poisson 开销超过 30%,12,12,一致
+论文对照,burst 开销超过 30%,4,4,一致
+论文对照,最大等待间隔均值方向,"[72, 24, 0]","[72, 24, 0]",一致
+微调,逐批方向,"[55, 24, 17]","[55, 24, 17]",一致
+微调,合并方向,"[24, 8, 0]","[24, 8, 0]",一致
+微调,B5 Kendall,0.6111,0.6111,一致
+敏感性,B5 43547,4.962267,4.962267,一致
+微调,B6 Kendall,0.6123,0.6123,一致
+敏感性,B6 43547,4.788108,4.788108,一致
+敏感性,个案,"[[42, 43547, 6, 3263, 18], [44, 43547, 6, 2249, 1667]]","[[42, 43547, 6, 3263, 18], [44, 43547, 6, 2249, 1667]]",一致
+敏感性,all b5_mean,9.0414,9.0414,一致
+敏感性,all b6_mean,8.2835,8.2835,一致
+敏感性,all change_pct,-8.38,-8.38,一致
+敏感性,omit_most_influential b5_mean,8.0385,8.0385,一致
+敏感性,omit_most_influential b6_mean,7.9892,7.9892,一致
+敏感性,omit_most_influential change_pct,-0.61,-0.61,一致

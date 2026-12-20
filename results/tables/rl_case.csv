@@ -1,0 +1,3 @@
+﻿scenario,num_requests,batch_size,seed,request_id,output_length,latency_b5,latency_b6,difference
+poisson,300,4,42,43547,6,3263,18,-540.8333333333334
+poisson,300,4,44,43547,6,2249,1667,-97.0

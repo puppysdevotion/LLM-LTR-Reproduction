@@ -1,0 +1,68 @@
+{
+  "inputs": {
+    "data/processed/test.csv": "7f58991acbf192c3797e1788d6452168a97125a5684a2efb871a1e2313ad9a97",
+    "results/predictions.csv": "07dfec1caac43abb713ae8f70a871fe8b4813836d3d8e720b1cc84fa33a03026",
+    "results/tables/predictor_test_diagnostics.csv": "cc950b13d7bbfafa7fdf15186332c281c12315009f52414995d92563cd3bd628",
+    "results/simulation_results.csv": "267df8efceb7d8aab4bc5f0b1c7ed84a44a52a15bb112885c60b5b56ba7e78e8",
+    "results/tables/rl_finetune_comparison.csv": "71531e7fc2ae1cb580208a1764ee6737ee70aaf5bf7a4668d1e6d9f07f33749e",
+    "template": "a743e4a95e3e0530f0884acd85b6ff3f4593f7d91653a51167713b0dfccfdd2f",
+    "chapter5": "0595a86a6e32eefcef6f4b9e459c48fcd20059fbacd28169abc773566e27c360"
+  },
+  "identical_bytes": true,
+  "replay_matches_after_newline_normalization": true,
+  "rows": {
+    "main": 105600,
+    "B5": 26400,
+    "H_Q_including_default": 9000,
+    "H_Q_added": 7200
+  },
+  "paired_batches": 96,
+  "distinct_ids": 1345,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "loads": [
+    "poisson",
+    "burst"
+  ],
+  "rate": 0.15,
+  "H": 16,
+  "Q": 4,
+  "p90": "linear across request observations within each group",
+  "event_replay_records": 141000,
+  "tables": {
+    "ablation.csv": 64,
+    "ablation_runs.csv": 192,
+    "b5_summary.csv": 96,
+    "by_length.csv": 384,
+    "comparison.csv": 96,
+    "comparison_runs.csv": 288,
+    "crosscheck.csv": 172,
+    "directions_pooled.csv": 80,
+    "directions_seed.csv": 80,
+    "fcfs_queue.csv": 96,
+    "length_contributions.csv": 192,
+    "paired_fcfs.csv": 96,
+    "parameter_runs.csv": 30,
+    "parameter_sweep.csv": 10,
+    "pooled_summary.csv": 128,
+    "rl_case.csv": 2,
+    "rl_sensitivity.csv": 64,
+    "summary.csv": 384,
+    "workload.csv": 32
+  },
+  "runtime": {
+    "python": "3.13.5",
+    "pandas": "2.2.3",
+    "numpy": "2.3.4",
+    "matplotlib": "3.10.0"
+  },
+  "scheduler": {
+    "metrics.py": "870c14b522fb6bffe06d89668ee42929fff65fe9e9bf9c031dbce35fa7676abf",
+    "run.py": "fd55e8b893346248d1a25ab819e5df3deb84aee4a88c26f0b018d489288ee01a",
+    "scheduler.py": "4265d7c47e0f70c51d0fff71632d2f02aef677c4b7654903d3c6c9596a7a66a6",
+    "simulator.py": "563690538d781be3851d132edec8f2feba52a9ad18665066294bf7bd84f7d8c5"
+  }
+}
