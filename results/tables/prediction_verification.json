@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "pred_csv": "E:\\深度学习\\transfer\\GitHub-Work\\results\\predictions.csv",
+  "rows": 5000,
+  "utf8_bom": true,
+  "exact_order_match": true,
+  "id_set_match": true,
+  "all_finite": true,
+  "score_min": 0.988799,
+  "score_median": 3.9058695,
+  "score_max": 5.993844,
+  "test_metrics": {
+    "kendall_tau_b": 0.6122713971313569,
+    "spearman_rho": 0.806791532774196,
+    "pairwise_acc": 0.8061356985656785,
+    "ndcg_at_50": 0.9941943138374361,
+    "ndcg_at_200": 0.9905715593032318,
+    "top20_short_recall": 0.679,
+    "bucket_kendall_tau_b": 0.6256970906971676,
+    "proxy_fcfs_mct": 920.3575,
+    "proxy_ltr_mct": 587.3153125,
+    "proxy_oracle_mct": 496.8335416666667,
+    "proxy_reduction_vs_fcfs": 0.3618617629562425,
+    "proxy_sjf_gap_closed": 0.7863597346667224
+  },
+  "num_models": 1,
+  "total_inference_sec": 0.0799,
+  "ms_per_request": 0.016
+}

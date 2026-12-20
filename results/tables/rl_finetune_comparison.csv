@@ -1,0 +1,3 @@
+﻿stage,test_kendall_tau_b,test_spearman_rho,test_ndcg_at_50,test_top20_short_recall,test_proxy_ltr_mct,test_proxy_reduction_vs_fcfs,test_proxy_sjf_gap_closed,infer_ms_per_req
+Stage1_Supervised_HTS_LTR (B5),0.6110928223097859,0.8052432406383456,0.9942257974727509,0.678,588.3583333333333,0.3607284850361589,0.7838970148776511,0.0062
+Stage2_RL_PG_Rank_Finetuned (B6),0.6122714040565881,0.806791565070532,0.9941943138374361,0.679,587.3153125,0.3618617629562425,0.7863597346667224,0.0037
