@@ -1,0 +1,74 @@
+[
+  {
+    "epoch": 0,
+    "mean_train_reward": 0.7708675368470859,
+    "pg_loss": 0.0,
+    "val_kendall_tau_b": 0.6070432918672087,
+    "val_proxy_ltr_mct": 610.6245833333334,
+    "val_proxy_sjf_gap_closed": 0.7708675368470859
+  },
+  {
+    "epoch": 1,
+    "mean_train_reward": 0.7626768096208573,
+    "pg_loss": -0.052641895370744166,
+    "val_kendall_tau_b": 0.6074505295260564,
+    "val_proxy_ltr_mct": 611.1209375,
+    "val_proxy_sjf_gap_closed": 0.7697491626275715
+  },
+  {
+    "epoch": 2,
+    "mean_train_reward": 0.7663451895236969,
+    "pg_loss": -0.05187270865384489,
+    "val_kendall_tau_b": 0.6081833598065525,
+    "val_proxy_ltr_mct": 609.9513541666666,
+    "val_proxy_sjf_gap_closed": 0.7723844419007526
+  },
+  {
+    "epoch": 3,
+    "mean_train_reward": 0.7661286799192428,
+    "pg_loss": -0.05000234342897311,
+    "val_kendall_tau_b": 0.6084371172241106,
+    "val_proxy_ltr_mct": 609.9988541666667,
+    "val_proxy_sjf_gap_closed": 0.7722774159523584
+  },
+  {
+    "epoch": 4,
+    "mean_train_reward": 0.7657961788415909,
+    "pg_loss": -0.05137354722432792,
+    "val_kendall_tau_b": 0.6077896305698317,
+    "val_proxy_ltr_mct": 610.0048958333333,
+    "val_proxy_sjf_gap_closed": 0.772263803002782
+  },
+  {
+    "epoch": 5,
+    "mean_train_reward": 0.7699870052099228,
+    "pg_loss": -0.05015525610819459,
+    "val_kendall_tau_b": 0.6075093875209349,
+    "val_proxy_ltr_mct": 609.909375,
+    "val_proxy_sjf_gap_closed": 0.7724790284297064
+  },
+  {
+    "epoch": 6,
+    "mean_train_reward": 0.7693441401004791,
+    "pg_loss": -0.05259488470118959,
+    "val_kendall_tau_b": 0.6079892496410202,
+    "val_proxy_ltr_mct": 609.3544791666667,
+    "val_proxy_sjf_gap_closed": 0.773729307436496
+  },
+  {
+    "epoch": 7,
+    "mean_train_reward": 0.7676938613176346,
+    "pg_loss": -0.05092147940900177,
+    "val_kendall_tau_b": 0.6082809740221023,
+    "val_proxy_ltr_mct": 609.8490625,
+    "val_proxy_sjf_gap_closed": 0.7726149232194439
+  },
+  {
+    "epoch": 8,
+    "mean_train_reward": 0.770627259349823,
+    "pg_loss": -0.05136480750739574,
+    "val_kendall_tau_b": 0.6087917199011579,
+    "val_proxy_ltr_mct": 609.8330208333333,
+    "val_proxy_sjf_gap_closed": 0.7726510679476296
+  }
+]
